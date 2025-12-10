@@ -1,0 +1,8 @@
+# 该配置文件主要包括四个部分，directory代表积压文件存放的目录;ftp_server代表目的端ftp服务器的地址，ftp_port代表ftp服务的端口，ftp_username、ftp_password分别代表目的端ftp服务的用户名和密码。
+
+directory:
+  - /home/test2/
+ftp_server: 172.29.5.59
+ftp_port: 21
+ftp_username: test2
+ftp_password: test2
